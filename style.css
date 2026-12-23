@@ -1,0 +1,44 @@
+body {
+  font-family: sans-serif;
+  background: #f1f8e9;
+  margin: 0;
+  padding: 16px;
+  color: #1b1b1b;
+}
+h1 { text-align: center; color: #2e7d32; }
+.carte {
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+label { display: block; margin-bottom: 12px; }
+input {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+button {
+  width: 100%;
+  padding: 14px;
+  font-size: 16px;
+  background: #2e7d32;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  margin-top: 8px;
+}
+button.gris { background: #757575; }
+.barre {
+  background: #ddd;
+  height: 16px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+#remplissage {
+  background: #2e7d32;
+  height: 100%;
+  width: 0%;
+}
